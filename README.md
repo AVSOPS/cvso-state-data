@@ -19,7 +19,7 @@ A national veteran resource directory is only as good as its data. By making thi
 
 ## What's in This Repository
 
-Each state and DC has its own directory. Data files follow a consistent CSV format documented in the [Data Format wiki page](https://github.com/avsops/state-data/wiki/Data-Format).
+Each state and DC has its own directory. Data files follow a consistent CSV format documented in the [Data Format wiki page](https://github.com/AVSOPS/cvso-state-data/wiki/Data-Format).
 
 ### Data Types
 
@@ -28,10 +28,11 @@ Each state and DC has its own directory. Data files follow a consistent CSV form
 | CVSO Directory | `{State}_cvso.csv` | County Veteran Service Officer contact info |
 | State VA Offices | `{State}_va_offices.csv` | Regional VA office locations and hours |
 | Veteran Programs | `{State}_veteran_programs.csv` | State-specific benefits and programs |
+| **State DVA Offices** | `state-va-offices.csv` | All 50 state Departments of Veterans Affairs — address, phone, website |
 
 ### Coverage Status
 
-All 50 states + DC have directories. See the [State Status](https://github.com/avsops/state-data/wiki/State-Status) page for a full breakdown of which states have collected data.
+All 50 states + DC have directories. See the [State Status](https://github.com/AVSOPS/cvso-state-data/wiki/State-Status) page for a full breakdown of which states have collected data.
 
 ## How to Use This Data
 
@@ -48,13 +49,14 @@ You don't need to know how to code. See [CONTRIBUTING.md](CONTRIBUTING.md) for s
 ## Repository Structure
 
 ```
-state-data/
+cvso-state-data/
+├── state-va-offices.csv         ← All 50 state DVA offices
 ├── AK - Alaska/
 ├── AL - Alabama/
 ├── AR - Arkansas/
 ├── ...
 ├── IN - Indiana/
-│   └── Indiana_cvso.csv    ← Example: CVSO directory, 92 counties
+│   └── Indiana_cvso.csv         ← Example: CVSO directory, 92 counties
 ├── ...
 └── WY - Wyoming/
 ```
@@ -62,8 +64,8 @@ state-data/
 ## Links
 
 - 🌐 [AVSOPS.com](https://avsops.com) — The live directory
-- 📖 [Wiki](https://github.com/avsops/state-data/wiki) — Data format specs, contributing guide, state status
-- 📋 [Project Board](https://github.com/users/avsops/projects/1) — State data collection progress
+- 📖 [Wiki](https://github.com/AVSOPS/cvso-state-data/wiki) — Data format specs, contributing guide, state status
+- 📋 [Project Board](https://github.com/orgs/AVSOPS/projects) — State data collection progress
 - 🤝 [CONTRIBUTING.md](CONTRIBUTING.md) — How to help
 
 ---
